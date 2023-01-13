@@ -378,7 +378,7 @@ Before starting the control process
 ![before_start_main_process](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/before_start_main_process.png "before_start_main_process.png")
 
 After starting the child process, include cron/inc/callback_cron.php
-![multithreading_start](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/mmultithreading_include_callback_cron.png "multithreading_include_callback_cron.png")
+![multithreading_start](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/multithreading_include_callback_cron.png "multithreading_include_callback_cron.png")
 
 After starting the child process, an example of filling the queue
 ![example_queue_address_manager_push](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/example_queue_address_manager_push.png "example_queue_address_manager_push.png")
