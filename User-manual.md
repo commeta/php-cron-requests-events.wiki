@@ -136,18 +136,17 @@ It is possible to run a task on multiple cores, a queue handler implementation w
 ## Launch parameters
 ```
 $cron_settings=[
-'log_file'=> $cron_root . 'cron/log/cron.log', // Path to log file, false - disables logging
-'dat_file'=> $cron_root . 'cron/dat/cron.dat', // Path to the thread manager system file
-'queue_file'=> $cron_root . 'cron/dat/queue.dat', // Path to the multiprocess queue system file
-'site_root'=> '',
-'delay'=> 1, // Timeout until next run in seconds
-'daemon_mode'=> true, // true\false resident mode (background service)
-'log_rotate_max_size'=> 10 * 1024 * 1024, // Maximum log size log 10 in MB
-'log_rotate_max_files'=> 5, // Store max 5 archived log files
-'log_level'=> 5, // Log verbosity: 2 warning, 5 debug
-'url_key'=> 'my_secret_key', // Launch key in URI
+	'log_file'=> $cron_root . 'cron/log/cron.log', // Path to log file, false - disables logging
+	'dat_file'=> $cron_root . 'cron/dat/cron.dat', // Path to the thread manager system file
+	'queue_file'=> $cron_root . 'cron/dat/queue.dat', // Path to the multiprocess queue system file
+	'site_root'=> '',
+	'delay'=> 1, // Timeout until next run in seconds
+	'daemon_mode'=> true, // true\false resident mode (background service)
+	'log_rotate_max_size'=> 10 * 1024 * 1024, // Maximum log size log 10 in MB
+	'log_rotate_max_files'=> 5, // Store max 5 archived log files
+	'log_level'=> 5, // Log verbosity: 2 warning, 5 debug
+	'url_key'=> 'my_secret_key', // Launch key in URI
 ];
-
 
 $paths="/usr/bin:/usr/local/bin"; // If the PATH environment variable is empty, use system paths, executable search directories: wget, curl
 $profiler['time'] > $time - 15 // 15 sec. cron.php modification time check interval, if newer then restart
