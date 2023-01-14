@@ -233,8 +233,8 @@ This file will be launched according to the schedule, the path to the file is sp
 ### Example from file: `example_parallel_function_launch_connector.php`
 ### Example from file: `example_parallel_function_launch_cron_settings.php`
 #### Execution script:
-- Include `include('cron.php')` in your script
-- Add the function `'function'=> 'get_param'` to the task list `$cron_jobs[]` with the given interval `'interval'=> 0`
+- Add `include('cron.php')` in your script
+- Add `'function'=> 'get_param'` to the task list `$cron_jobs[]` with the given `'interval'=> 0`
 - Specify a timeout before running `$cron_settings['delay']= -1`
 - Disable resident mode `$cron_settings['daemon_mode']= false`
 - Specify startup mode `'multithreading'=> false`
@@ -245,8 +245,8 @@ This file will be launched according to the schedule, the path to the file is sp
 
 
 To transfer mutable data, use the api functions:
-- `queue_address_push();` sending example [example_parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_connector.php) is connected in the file where necessary call the parallel execution of the function.
-- `queue_address_pop();` delivery example [example_parallel_function_launch_cron_settings.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_cron_settings.php) `cron launch settings .php` and defining the data handler function in a separate process.
+- `queue_address_push();` sending [example_parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_connector.php) is connected in the file where necessary call the parallel execution of the function.
+- `queue_address_pop();` delivery [example_parallel_function_launch_cron_settings.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_cron_settings.php) `cron launch settings .php` and defining the data handler function in a separate process.
 
 
 ## php multicore api multithreaded queue example
