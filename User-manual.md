@@ -229,7 +229,7 @@ Frame access time from 0.00001 second depending on the frame size, intensity of 
 This file will be launched according to the schedule, the path to the file is specified in the field `$cron_jobs[$job_process_id]['callback']`
 
 
-## Run functions in parallel
+## Parallel function launch
 ### Example from file: `example_parallel_function_launch_connector.php`
 ### Example from file: `example_parallel_function_launch_cron_settings.php`
 #### Execution script:
