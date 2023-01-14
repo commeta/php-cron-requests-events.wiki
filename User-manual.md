@@ -242,9 +242,8 @@ This file will be launched according to the schedule, the path to the file is sp
 - Each subdirectory will run a separate copy of `cron.php`
 
 To transfer mutable data, use the api functions:
-- `queue_address_push();` sending example [example_parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_connector.php)
-- `queue_address_pop();` delivery example [example_parallel_function_launch_cron_settings.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_cron_settings.php)
-
+- `queue_address_push();` sending [example_parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_connector.php)
+- `queue_address_pop();` delivery [example_parallel_function_launch_cron_settings.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_cron_settings.php)
 
 ## php multicore api multithreaded queue example
 ### Example from file: `callback_addressed_queue_example.php`
