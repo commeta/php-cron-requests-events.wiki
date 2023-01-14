@@ -85,7 +85,7 @@ When selecting the `$cron_settings['delay']` parameter, you can look at the serv
 
 
 ## Task start example
-In the context of the cron.php file, the CRON Job section
+In the context of the `cron.php` file, the CRON Job section
 ```
 ###########################
 $cron_jobs[]= [ // CRON Job 1, example
@@ -170,15 +170,15 @@ To delay the launch of a function in the background, it is enough to add the fun
 
 
 ## CRON event handler
-### Example from file: cron/inc/callback_cron.php
+### Example from file: `callback_cron.php`
 
-This file will be launched according to the schedule, the path to the file is specified in the field $cron_jobs[$job_process_id]['callback']
+This file will be launched according to the schedule, the path to the file is specified in the field `$cron_jobs[$job_process_id]['callback']`
 
 #### Variables
-- $cron_session, stores the service fields of the session of each $cron_jobs job separately
-- $job_process_id, contains the job sequence number from $cron_jobs
+- `$cron_session`, stores the service fields of the session of each `$cron_jobs` job separately
+- `$job_process_id`, contains the job sequence number from `$cron_jobs`
 
-The variables will retain their values between scheduled task runs, but until the fields in $cron_jobs[$job_process_id] are changed.
+The variables will retain their values between scheduled task runs, but until the fields in `$cron_jobs[$job_process_id]` are changed.
 ```
 Array // $cron_session
 (
