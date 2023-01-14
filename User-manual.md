@@ -164,7 +164,7 @@ It is possible to run a task on multiple cores, a queue handler implementation w
 - Enabled OPcache saves system resource overhead when running a thread, and optimizes code execution.
 - Using a multi-core queue, in some cases suitable for replacing microservices.
 
-#### Variables
+## Variables
 - `$cron_session`, stores the service fields of the session of each `$cron_jobs` job separately
 - `$job_process_id`, contains the job sequence number from `$cron_jobs`
 - `$cron_settings`, contains `cron.php` settings
