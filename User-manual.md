@@ -84,7 +84,6 @@ $host="localhost"; // To run through the CLI console, enter your domain name and
 When selecting the `$cron_settings['delay']` parameter, you can look at the server logs, usually the host is polled every minute by a mass of bots.
 
 
-
 ## Task start example
 In the context of the cron.php file, the CRON Job section
 ```
@@ -167,6 +166,7 @@ To delay the launch of a function in the background, it is enough to add the fun
 - Set the startup mode to `multithreading=> false` and include('cron.php') in your script.
 - The function must be defined in the cron.php file
 - Parameters are passed through task parameters `$cron_jobs[]['param']`
+- It is possible to pass parameters through a session file
 
 
 ## CRON event handler
