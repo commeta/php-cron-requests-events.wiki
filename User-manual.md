@@ -41,19 +41,7 @@ Procedural code based on built-in functions, no dependencies on third-party modu
 Download the script to any site directory:
 - CLI: 
 ```
-wget "https://raw.githubusercontent.com/commeta/php-cron-requests-events/main/cron.php"
-```
-
-dependency install
-- PHP: 
-```
- if(!file_exists(dirname(__FILE__).'/cron.php'))  // before include('cron.php') connector
- 	file_put_content(
- 		dirname(__FILE__).'/cron.php', 
- 		file_get_contents(
- 			'https://raw.githubusercontent.com/commeta/php-cron-requests-events/main/cron.php'
- 		)
- 	);
+wget "https://github.com/commeta/php-cron-requests-events/archive/refs/heads/main.zip"
 ```
 
 ## Launch parameters
@@ -86,7 +74,7 @@ When selecting the `$cron_settings['delay']` parameter, you can look at the serv
 
 
 ## Task start example
-In the context of the `cron.php` file, the CRON Job section
+In the context of the `cron_settings.conf.php` file, the CRON Job section
 ```
 ###########################
 # EXAMPLES
@@ -234,7 +222,7 @@ This file will be launched according to the schedule, the path to the file is sp
 ### Example from file: `example_parallel_function_launch_connector.php`
 ### Example from file: `example_parallel_function_launch_cron_settings.php`
 #### Execution script:
-- Uncomment the line `include('cron/inc/example_parallel_function_launch_cron_settings.php');` in `cron.php`
+- Uncomment the line `include('cron_launch.conf.php');` in `cron.php`
 - Prepare array for transfer and run anywhere in your script
 ```
 include('cron/inc/example_parallel_function_launch_connector.php');
