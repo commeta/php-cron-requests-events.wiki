@@ -416,7 +416,7 @@ After running the parameter passing script to run the function in a parallel pro
 ![parallel_function_launch_connector](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/parallel_function_launch_connector.png "parallel_function_launch_connector.png")
 
 After running `cron.php` with a function to process data in a parallel process, example `cron_launch.conf.php`
-![parallel_function_launch_cron_settings](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/example_parallel_function_launch_cron_settings.png "example_parallel_function_launch_cron_settings.png")
+![cron_launch.conf.php`](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/example_parallel_function_launch_cron_settings.png "example_parallel_function_launch_cron_settings.png")
 
 After starting the child process, an example `queue_address_manager(true)`, log on
 ![example_queue_address_manager_push](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/example_queue_address_manager_push.png "example_queue_address_manager_push.png")
