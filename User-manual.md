@@ -237,8 +237,8 @@ This file will be launched according to the schedule, the path to the file is sp
 - Uncomment the line `include('cron/inc/example_parallel_function_launch_cron_settings.php');` in `cron.php`
 - Prepare an array for transfer and include the example file anywhere in your script
 ```
-$params=[
-'process_id'=> getmypid(),
+$params= [
+	'process_id'=> getmypid(),
 ];
 include('cron/inc/example_parallel_function_launch_connector.php');
 ```
