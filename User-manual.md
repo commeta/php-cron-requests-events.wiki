@@ -74,7 +74,7 @@ When selecting the `$cron_settings['delay']` parameter, you can look at the serv
 
 
 ## Task start example
-In the context of the `cron_settings.conf.php` file, the CRON Job section
+In the context of the `cron/inc/cron_settings.conf.php` file, the CRON Job section
 ```
 ###########################
 # EXAMPLES
@@ -219,13 +219,13 @@ This file will be launched according to the schedule, the path to the file is sp
 
 
 ## Parallel function launch
-### Example from file: `example_parallel_function_launch_connector.php`
-### Example from file: `example_parallel_function_launch_cron_settings.php`
+### Example from file: `parallel_function_launch_connector.php`
+### Example from file: `cron_launch.conf.php`
 #### Execution script:
 - Uncomment the line `include('cron_launch.conf.php');` in `cron.php`
 - Prepare array for transfer and run anywhere in your script
 ```
-include('cron/inc/example_parallel_function_launch_connector.php');
+include('cron/inc/parallel_function_launch_connector.php');
 
 $cron_root_dir= dirname(__FILE__);
 $frame_size= 64;
@@ -239,8 +239,8 @@ send_param_and_parallel_launch(serialize($params), $cron_root_dir, $frame_size);
 - It is possible to install multiple copies in different subdirectories
 
 Api functions are used to transmit the modified data:
-- `queue_address_push();` sending [example_parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_connector.php) is connected in the file where necessary call the parallel execution of the function.
-- `queue_address_pop();` delivery [example_parallel_function_launch_cron_settings.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/example_parallel_function_launch_cron_settings.php) `cron launch settings .php` and defining the data handler function in a separate process.
+- `queue_address_push();` sending [parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/parallel_function_launch_connector.php) is connected in the file where necessary call the parallel execution of the function.
+- `queue_address_pop();` delivery [cron_launch.conf.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/cron_launch.conf.php) `cron_launch.conf.php` and defining the data handler function in a separate process.
 
 In the example above, an array is added to the queue and a parallel process is started.
 The handler function in a parallel process takes one frame of data from the shared queue. The queue works in LIFO mode. Processing of the data added to the queue can begin immediately after the addition, if the parallel process has managed to process its data.
@@ -412,10 +412,10 @@ After starting the control process, `'daemon_mode'=> false`, log on
 After starting the child process, `include callback_cron.php`, log on
 ![multithreading_start](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/multithreading_include_callback_cron.png "multithreading_include_callback_cron.png")
 
-After running the parameter passing script to run the function in a parallel process, example `example_parallel_function_launch_connector.php`
-![parallel_function_launch_connector](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/example_parallel_function_launch_connector.png "example_parallel_function_launch_connector.png")
+After running the parameter passing script to run the function in a parallel process, example `parallel_function_launch_connector.php`
+![parallel_function_launch_connector](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/parallel_function_launch_connector.png "parallel_function_launch_connector.png")
 
-After running `cron.php` with a function to process data in a parallel process, example `example_parallel_function_launch_cron_settings.php`
+After running `cron.php` with a function to process data in a parallel process, example `cron_launch.conf.php`
 ![parallel_function_launch_cron_settings](https://raw.githubusercontent.com/commeta/php-cron-requests-events/master/docs/example_parallel_function_launch_cron_settings.png "example_parallel_function_launch_cron_settings.png")
 
 After starting the child process, an example `queue_address_manager(true)`, log on
