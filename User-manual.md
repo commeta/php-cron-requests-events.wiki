@@ -219,13 +219,13 @@ This file will be launched according to the schedule, the path to the file is sp
 
 
 ## Parallel function launch
-### Example from file: `parallel_function_launch_connector.php`
 ### Example from file: `cron_launch.conf.php`
 #### Execution script:
-- Uncomment the line `include('cron_launch.conf.php');` in `cron.php`
+- Uncomment the line `include('cron/inc/cron_launch.conf.php');` in `cron.php`
+- Comment the line `include('cron/inc/cron_settings.conf.php');` in `cron.php`
 - Prepare array for transfer and run anywhere in your script
 ```
-include('cron/inc/parallel_function_launch_connector.php');
+include('cron/inc/cron_launch.conf.php');
 
 $cron_root_dir= dirname(__FILE__);
 $frame_size= 64;
@@ -239,7 +239,7 @@ send_param_and_parallel_launch(serialize($params), $cron_root_dir, $frame_size);
 - It is possible to install multiple copies in different subdirectories
 
 Api functions are used to transmit the modified data:
-- `queue_address_push();` sending [parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/parallel_function_launch_connector.php) is connected in the file where necessary call the parallel execution of the function.
+- `queue_address_push();` sending [parallel_function_launch_connector.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/cron_launch.conf.ph) is connected in the file where necessary call the parallel execution of the function.
 - `queue_address_pop();` delivery [cron_launch.conf.php](https://github.com/commeta/php-cron-requests-events/blob/main/cron/inc/cron_launch.conf.php) and defining the data handler function in a separate process.
 
 In the example above, an array is added to the queue and a parallel process is started.
