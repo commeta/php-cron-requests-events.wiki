@@ -212,7 +212,7 @@ Frame access time from 0.00001 second depending on the frame size, intensity of 
 
 
 ## CRON event handler
-### Example from file: `callback_cron.php`
+**Example from file: `callback_cron.php`**
 
 This file will be launched according to the schedule, the path to the file is specified in the field `$cron_requests_events_jobs[$job_process_id]['callback']`
 
