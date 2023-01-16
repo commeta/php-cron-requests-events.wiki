@@ -218,7 +218,6 @@ This file will be launched according to the schedule, the path to the file is sp
 
 
 ## Parallel function launch
-## Execution script:
 - Specify the startup flag `$cron_requests_events_start= false;`
 - Connect `include('cron.php ');` in your script
 - Prepare the array for transmission and run it anywhere in your script
@@ -248,8 +247,6 @@ The handler function in a parallel process takes one frame of data from the shar
 
 
 ## php multicore api multithreaded queue example
-## Example from file: `cron.php`
-
 - call `queue_address_manager(true); // creates a list of micro tasks and puts them in the queue.`
 - call `queue_address_manager(false); // starts the micro task handler.`
 
